@@ -43,7 +43,7 @@ The main findings were:
 - **A need for guidance:** A structured form can make the information required at each step easier to understand.
 - **Frustration on both sides:** Elsa needs to protect her working time, while customers want a simpler ordering experience.
 
-The persona focuses on **Elsa as the seamstress and business owner**, including her goals, frustrations, behaviors and needs. **Sarah is only a sample customer name used in the prototype.**
+The persona focuses on **Elsa as the seamstress and business owner**, including her goals, frustrations, behaviors and needs.
 
 ## Ideation
 
@@ -57,7 +57,7 @@ The ideas were grouped into five themes:
 4. Instagram integration
 5. Automation features
 
-The selected concept, **Elsa’s Smart Order Form**, combines structured information collection, visual choices and delivery planning. The detailed ideas and voting results are preserved in the [Ideation Board](Idbenkellal_Mossab_IdeationBoard_V2.pdf).
+The selected concept, **Elsa’s Smart Order Form**, combines structured information collection, visual choices and delivery planning. The detailed ideas and voting results are preserved in the [Ideation Board](Ideation_Idbenkellal_Mossab/Idbenkellal_Mossab_IdeationBoard_20251113_V2.pdf).
 
 ## Solution concept
 
@@ -122,14 +122,16 @@ The process centers on a focused set of methods: interviews to understand the pr
 
 ## Project documents
 
-The links below use the corrected V2 filenames. Keep these PDFs in the same directory as this README.
-
 | Phase | Documents |
 | --- | --- |
-| Strategy | [UX Strategy](Idbenkellal_Mossab_UXStrategy_V2.pdf) |
-| Empathy | [Interview guide and customer notes](Idbenkellal_Mossab_Empathy_V2.pdf) · [Key learnings](Idbenkellal_Mossab_KeyLearnings_V2.pdf) |
-| Define | [Persona](Idbenkellal_Mossab_Persona_V2.pdf) |
-| Problem statement | [HMW, KPIs and key learnings](Idbenkellal_Mossab_ProblemStatement_V2.pdf) |
-| Ideation | [Workshop script](Idbenkellal_Mossab_IdeationScript_V2.pdf) · [Ideas board and selected concept](Idbenkellal_Mossab_IdeationBoard_V2.pdf) · [Key learnings](Idbenkellal_Mossab_IdeationLearnings_V2.pdf) |
-| Prototype | [User flow](Idbenkellal_Mossab_UserFlow_V2.pdf) · [Figma flow board](https://www.figma.com/board/59LKDF1IrCMnfB3WnQnCkQ/Untitled?node-id=1-2) |
-| Testing | [Test protocol](Idbenkellal_Mossab_TestProtocol_V2.pdf) · [Findings and proposed improvements](Idbenkellal_Mossab_TestProtocol_KeyLearnings_V2.pdf) |
+| Strategy | [UX Strategy](Idbenkellal_Mossab_UXStrategy_20251112_V2.pdf) |
+| Empathy | [Interview guide and customer notes](Empathy_Idbenkellal_Mossab/Idbenkellal_Mossab_Empathy_20251114_V2.pdf) · [Key learnings](Empathy_Idbenkellal_Mossab/Idbenkellal_Mossab_KeyLearnings_20251114_V2.pdf) |
+| Define | [Persona](Idbenkellal_Mossab_Persona_20251112_V2.pdf) |
+| Problem statement | [HMW, KPIs and key learnings](Idbenkellal_Mossab_ProblemStatement_20251112_V2.pdf) |
+| Ideation | [Workshop script](Ideation_Idbenkellal_Mossab/Idbenkellal_Mossab_IdeationScript_20251113_V2.pdf) · [Ideas board and selected concept](Ideation_Idbenkellal_Mossab/Idbenkellal_Mossab_IdeationBoard_20251113_V2.pdf) · [Key learnings](Ideation_Idbenkellal_Mossab/Idbenkellal_Mossab_keyLearnings_20251113_V2.pdf) |
+| Prototype | [Prototype](Prototype_Idbenkellal_Mossab/Idbenkellal_Mossab_Prototype_20251115_V1.pdf) · [User flow](Prototype_Idbenkellal_Mossab/Idbenkellal_Mossab_UserFlow_20251115_V1.pdf) · [Key learnings](Prototype_Idbenkellal_Mossab/Idbenkellal_Mossab_KeyLearnings_20251115_V1.pdf) · [Figma flow board](https://www.figma.com/board/59LKDF1IrCMnfB3WnQnCkQ/Untitled?node-id=1-2) |
+| Testing | [Test protocol](TestProtocol_Idbenkellal_Mossab/Idbenkellal_Mossab_TestProtocol_20251112_V2.pdf) · [Findings and proposed improvements](TestProtocol_Idbenkellal_Mossab/Idbenkellal_Mossab_TestProtocol_KeyLearnings_20251112_V2.pdf) |
+
+## Reflection
+
+TODO: write reflection.
