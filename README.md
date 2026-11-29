@@ -131,7 +131,3 @@ The process centers on a focused set of methods: interviews to understand the pr
 | Ideation | [Workshop script](Ideation_Idbenkellal_Mossab/Idbenkellal_Mossab_IdeationScript_20251113_V2.pdf) · [Ideas board and selected concept](Ideation_Idbenkellal_Mossab/Idbenkellal_Mossab_IdeationBoard_20251113_V2.pdf) · [Key learnings](Ideation_Idbenkellal_Mossab/Idbenkellal_Mossab_keyLearnings_20251113_V2.pdf) |
 | Prototype | [Prototype](Prototype_Idbenkellal_Mossab/Idbenkellal_Mossab_Prototype_20251115_V1.pdf) · [User flow](Prototype_Idbenkellal_Mossab/Idbenkellal_Mossab_UserFlow_20251115_V1.pdf) · [Key learnings](Prototype_Idbenkellal_Mossab/Idbenkellal_Mossab_KeyLearnings_20251115_V1.pdf) · [Figma flow board](https://www.figma.com/board/59LKDF1IrCMnfB3WnQnCkQ/Untitled?node-id=1-2) |
 | Testing | [Test protocol](TestProtocol_Idbenkellal_Mossab/Idbenkellal_Mossab_TestProtocol_20251116_V2.pdf) · [Findings and proposed improvements](TestProtocol_Idbenkellal_Mossab/Idbenkellal_Mossab_TestProtocol_KeyLearnings_20251116_V2.pdf) |
-
-## Reflection
-
-TODO: write reflection.
